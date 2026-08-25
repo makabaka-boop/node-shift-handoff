@@ -1,0 +1,16 @@
+{
+  "name": "node-shift-handoff",
+  "version": "1.0.0",
+  "description": "一线值班班次交接摘要服务：记录交接事项、处理进展、阻塞标记、交接摘要与确认记录",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "seed": "node --no-warnings scripts/seed.js",
+    "demo": "bash scripts/demo.sh",
+    "reset": "rm -f data/handoff.db data/handoff.db-wal data/handoff.db-shm"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT"
+}
