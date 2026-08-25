@@ -1,0 +1,16 @@
+{
+  "name": "node-shift-handoff",
+  "version": "1.0.0",
+  "description": "班次交接摘要服务：记录交接事项、状态流转、生成交接摘要与确认审计。",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "init-db": "node src/init-db.js",
+    "seed": "node src/seed.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT"
+}
