@@ -1,0 +1,12 @@
+{
+  "name": "node-shift-handoff",
+  "version": "1.0.0",
+  "description": "值班团队交接班事项沉淀服务（Node.js + SQLite，零依赖）",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
